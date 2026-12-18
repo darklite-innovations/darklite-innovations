@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, we're Darklite Innovations
 
-<!--
-**darklite-innovations/darklite-innovations** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Workflows • Multi-Agent Systems • Python & Antigravity IDE • Creative Visual Tech**
 
-Here are some ideas to get you started:
+Building high-spec tools, autonomous workflows, and developer systems for less.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Connect Across Platforms
+- **YouTube (Projects):** [@DarkliteProjects](https://www.youtube.com/@DarkliteProjects) — AI Workflows, Agents & Automation
+- **YouTube (Main Hub):** [@darkliteinnovations](https://www.youtube.com/@darkliteinnovations)
+- **Instagram:** [@darklite_innovations_official](https://www.instagram.com/darklite_innovations_official/)
+- **X (Twitter):** [@darklite_x](https://x.com/darklite_x)
+- **LinkedIn:** [Darklite Innovations](https://www.linkedin.com/in/darklite-innovations-8142aa457/)
+- **Hashnode:** [@darkliteinnovations](https://hashnode.com/@darkliteinnovations)
+- **Pinterest:** [@darkliteinnovations](https://in.pinterest.com/darkliteinnovations/)
+
+#### Featured Work
+- **[cli-vision](https://github.com/darklite-innovations/cli-vision)** — Universal media analysis MCP server for CLI agents
+- **Agentic OS** — Autonomous AI Agent Operating System & Multi-Agent Orchestrator
+- **Nova AI** — Behavioral study gate, focus monitor & zero-API built-in AI teacher
